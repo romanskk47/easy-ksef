@@ -43,7 +43,7 @@
     "electron": "44.13.3",
     "electron-builder": "26.15.3",
     "tailwindcss": "4.3.3",
-    "typescript": "7.0.2",
+    "typescript": "7.1.2",
     "vite": "8.3.8"
   },
   "overrides": {
