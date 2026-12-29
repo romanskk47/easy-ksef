@@ -5,7 +5,7 @@ Dla codziennego używania aplikacji wystarczy [instalator](../README.md#wybierz-
 ## Narzędzia
 
 - Git.
-- Node.js 24 (środowisko wydania: 24.14.0) i npm 11.9.0.
+- Node.js 24 (co najmniej 24.15.0) i npm 11.21.3. Do budowania wydań używamy Node.js 24.24.0.
 - .NET SDK 10.0.401.
 - Natywny system docelowy: Windows x64, macOS arm64/x64 lub Linux x64.
 
